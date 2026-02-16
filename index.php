@@ -9,4 +9,7 @@ function menu(){
 }
 function calculer($a,$b,$operation){
     return $operation ($a,$b);
-}
+}$addition=calculer(5,4,function($c,$d){
+    return $c +$d;
+});
+echo ("addition: $addition");
