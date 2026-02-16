@@ -1,1 +1,9 @@
 <?php
+function menu(){
+    echo ("========MENU========");
+    echo ("1 : Addition");
+    echo ("2 : Soustraction");
+    echo ("3 : Multiplication");
+    echo ("4 : Division");
+    echo ("5 : Quitter");
+}
