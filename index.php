@@ -7,3 +7,6 @@ function menu(){
     echo ("4 : Division");
     echo ("5 : Quitter");
 }
+function calculer($a,$b,$operation){
+    return $operation ($a,$b);
+}
