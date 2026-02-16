@@ -13,3 +13,7 @@ function calculer($a,$b,$operation){
     return $c +$d;
 });
 echo ("addition: $addition");
+$soustraction=calculer(5,4,function($c,$d){
+    return $c -$d;
+});
+echo ("soustraction: $soustraction");
