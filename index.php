@@ -17,3 +17,7 @@ $soustraction=calculer(5,4,function($c,$d){
     return $c -$d;
 });
 echo ("soustraction: $soustraction");
+$multiplication=calculer(5,4,function($c,$d){
+    return $c * $d;
+});
+echo ("multiplication: $multiplication");
