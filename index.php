@@ -21,3 +21,13 @@ $multiplication=calculer(5,4,function($c,$d){
     return $c * $d;
 });
 echo ("multiplication: $multiplication");
+if ($d != 0){
+   $division=calculer(5,4,function($c,$d){
+    return $c / $d;
+});
+echo ("division: $division"); 
+}
+else{
+    echo ("division impossible");
+}
+
