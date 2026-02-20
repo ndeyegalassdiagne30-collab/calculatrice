@@ -6,4 +6,6 @@ function menu(){
     echo ("3 : Multiplication");
     echo ("4 : Division");
     echo ("5 : Quitter");
+    echo ("====================");
+
 }
